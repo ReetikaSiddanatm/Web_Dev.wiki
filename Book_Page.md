@@ -1,0 +1,2 @@
+Users get a list of books as a result from search.When user clicks on particular book,we direct the user to Book_Page where 
+they get the book details like title, author, publication year, ISBN number, and any reviews that users have left for the book on your website.
